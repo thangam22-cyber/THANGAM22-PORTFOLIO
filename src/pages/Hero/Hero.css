@@ -1,0 +1,73 @@
+.hero {
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  overflow: hidden;
+}
+
+.hero .content {
+  position: absolute;
+  bottom: 8%;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 18px;
+  text-align: center;
+  width: 100%;
+}
+
+.hero-text {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.hero-name {
+  font-size: 2.2rem;
+  font-weight: 800;
+  color: #fff;
+  letter-spacing: 1px;
+  text-shadow: 0 2px 16px rgba(0,0,0,0.5);
+  margin: 0;
+}
+
+.hero-title {
+  font-size: 1rem;
+  color: #e0e0e0;
+  text-shadow: 0 1px 8px rgba(0,0,0,0.5);
+  margin: 0;
+}
+
+.hero-sub {
+  font-size: 0.85rem;
+  color: #bdbdbd;
+  text-shadow: 0 1px 8px rgba(0,0,0,0.4);
+  margin: 0;
+}
+
+.buttn {
+  display: flex;
+  gap: 20px;
+}
+
+.buttn a {
+  text-decoration: none;
+  padding: 12px 30px;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  color: #ffffff;
+  border: 2px solid rgba(255,255,255,0.7);
+  background: rgba(0,0,0,0.25);
+  backdrop-filter: blur(4px);
+  transition: all 0.3s ease;
+}
+
+.buttn a:hover {
+  background: rgba(255,255,255,0.2);
+  color: white;
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+}
